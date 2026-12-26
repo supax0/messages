@@ -3,19 +3,19 @@
 // Templates name their arguments in braces (`{field}`; `{{` and `}}` are
 // literal braces). A message may have plural forms by CLDR category, selected
 // by a count: Arabic has six (zero, one, two, few, many, other), English two
-// (one, other). The language is a locale value (std.text.language): an
+// (one, other). The language is a locale value (std.env.language): an
 // Accept-Language header, the system language, or one tag. Lookup follows RFC
 // 4647 §3.4 for each preferred tag in order (ar-SA, then ar), then the
 // catalog's default language. An argument whose direction differs from the
 // message's (a Latin name inside an Arabic sentence) is isolated
-// (std.text.bidi), so it does not reorder the sentence around it.
+// (std.error.bidi), so it does not reorder the sentence around it.
 //
 // Every lookup is a scan of the catalog's entries; a catalog is built once
 // at startup and read by every request.
 استورد المكتبة.نصوص.من_بايتات;
-استورد المكتبة.نصوص.مقارنة;
-استورد المكتبة.نصوص.لغة;
-استورد المكتبة.نصوص.اتجاه;
+استورد المكتبة.شرائح_نصية.سمات;
+استورد المكتبة.بيئة.لغة;
+استورد المكتبة.أخطاء.اتجاه;
 
 // CLDR plural categories.
 @@اشتق(نسخ، استنساخ)

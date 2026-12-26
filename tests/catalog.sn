@@ -2,12 +2,12 @@
 // falling back from ar-SA to ar and then to the default language; named
 // arguments; Arabic's six plural forms and English's two; a Latin argument
 // isolated inside an Arabic sentence.
-import std.debug.assert;
+import std.panicking;
 import messages;
-import std.text.language;
-import std.text.compare;
-import std.text.bidi;
-import std.text.from_bytes;
+import std.env.language;
+import std.str.traits;
+import std.error.bidi;
+import std.string.from_bytes;
 
 def three(a: string, b: string, c: string): string {
     let out: mutable vector u8 = bytes_from_text(a);
